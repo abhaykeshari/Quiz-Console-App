@@ -38,6 +38,12 @@ public class QuestionService {
                 score++;
             }
         } 
-        System.out.println("your score is: "+score);
+        System.out.println("============== Your Score ===========");
+        System.out.println("total questions: " + questions.length);
+        System.out.println("correct answers: " + score);
+        System.out.println("incorrect answers: " + (questions.length - score));
+        System.out.println("final score: " + score + "/" + questions.length);
+        System.out.println("percentage: " + (score * 100 / questions.length) + "%");
+        System.out.println("====================================");
     }
 }
