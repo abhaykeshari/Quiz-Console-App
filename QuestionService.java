@@ -5,10 +5,10 @@ public class QuestionService {
     Question[] questions = new Question[5];
     public QuestionService(){
         questions[0] = new Question(1, "4", "2", "4", "6", "8", "What is the size of int?");
-        questions[1] = new Question(2, "8", "4", "8", "16", "32", "What is the size of double?");
-        questions[2] = new Question(3, "2", "1", "2", "4", "8", "What is the size of char?");
-        questions[3] = new Question(4, "8", "4", "8", "16", "32", "What is the size of long?");
-        questions[4] = new Question(5, "4", "2", "4", "6", "8", "What is the size of float?");
+        questions[1] = new Question(2, "8", "2", "4", "6", "8", "what is the size of double?");
+        questions[2] = new Question(3, "2", "2", "4", "6", "8", "What is the size of char?");
+        questions[3] = new Question(4, "4", "2", "4", "6", "8", "What is the size of float?");
+        questions[4] = new Question(5, "8", "2", "4", "6", "8", "What is the size of long?");
 
 
     }
@@ -38,12 +38,6 @@ public class QuestionService {
                 score++;
             }
         } 
-        System.out.println("========QUIZ RESULT========");
-        System.out.println("Total Questions: " + questions.length);
-        System.out.println("Correct Answers: " + score);
-        System.out.println("Incorrect Answers: " + (questions.length - score));
-        System.out.println("Score: " + score + "/" + questions.length);
-        System.out.println("Percentage: " + ((double)score/questions.length)*100 + "%");
-        System.out.println("===========================");
+        System.out.println("your score is: "+score);
     }
 }
